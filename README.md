@@ -1,4 +1,6 @@
-# **Jenkins CI/CD Pipeline for Spring Boot with Docker**
+# Jenkins CI/CD Pipeline for Spring Boot with Docker
+
+Oluwaseyi Michael Falode | Cloud & DevOps Engineering | Toronto, ON
 
 A declarative Jenkins pipeline that builds, containerizes, and publishes a Spring Boot REST application to Docker Hub — fully automated from source commit to registry push.
 
